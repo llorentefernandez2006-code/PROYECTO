@@ -1,0 +1,51 @@
+id,team_name,city,stadium,founded_year,league,budget
+1,Atletico de Madrid,Chiguayante,Wanda Metropolitano,1915,LaLiga,109289539
+2,Valencia,Zhongtang,Wanda Metropolitano,1947,Bundesliga,286142695
+3,Betis,Nanortalik,Benito Villamarin,1904,Bundesliga,398008266
+4,Sevilla,Chironkamba,Ramón Sánchez-Pizjuán,1886,Serie A,341525411
+5,Sevilla,Spånga,Camp Nou,1958,LaLiga,492885106
+6,Barcelona,Orekhovo-Zuyevo,Camp Nou,1971,Premier League,311943919
+7,Villareal,Shatian,Santiago Bernabeu,1882,Premier League,378175429
+8,Valencia,Sélestat,Ramón Sánchez-Pizjuán,1913,Serie A,170433597
+9,Levante,Millau,Ciutat de Valencia,1960,Premier League,161109906
+10,Villareal,Farinheiras,Estadio de la Ceramica,1966,LaLiga,171122485
+11,Sevilla,Arujá,Ciutat de Valencia,1989,Ligue 1,351652281
+12,Valencia,Staraya Russa,Santiago Bernabeu,1881,Bundesliga,422244304
+13,Valencia,Goyty,Wanda Metropolitano,1973,LaLiga,272432474
+14,Levante,Novoishimskiy,Wanda Metropolitano,1937,Premier League,88678879
+15,Valencia,Bumbuna,Benito Villamarin,1988,Ligue 1,485826450
+16,Atletico de Madrid,Ashtarak,Ciutat de Valencia,1975,Serie A,305299001
+17,Betis,Quintas,Camp Nou,1931,Premier League,398329120
+18,Granada,Wenjī,Wanda Metropolitano,1996,Ligue 1,233887141
+19,Levante,Maintang,Camp Nou,1892,Serie A,96663208
+20,Granada,Rajūzah,Estadio de la Ceramica,1961,LaLiga,67136517
+21,Real Madrid,Kuantan,Camp Nou,1951,LaLiga,472598633
+22,Granada,Marco,Wanda Metropolitano,1897,Serie A,315901510
+23,Atletico de Madrid,Bell Ville,Benito Villamarin,1892,Premier League,173247244
+24,Barcelona,Cuchumbaya,Benito Villamarin,1880,Premier League,135272202
+25,Betis,Prusice,Wanda Metropolitano,1894,Premier League,201926049
+26,Atletico de Madrid,Cayna,Ciutat de Valencia,1951,LaLiga,166785880
+27,Barcelona,Bonao,Benito Villamarin,1931,Ligue 1,405820260
+28,Real Madrid,Sandaogou,Wanda Metropolitano,1963,Premier League,410569497
+29,Villareal,Getung,Estadio de la Ceramica,1902,Bundesliga,79302435
+30,Barcelona,Sedlice,Wanda Metropolitano,1990,Bundesliga,163133653
+31,Levante,Almeria,Wanda Metropolitano,2017,LaLiga,376008607
+32,Atletico de Madrid,Łomianki,Santiago Bernabeu,1949,Bundesliga,439226807
+33,Levante,‘Amrān,Benito Villamarin,1882,LaLiga,80023853
+34,Granada,Málaga,Benito Villamarin,2002,LaLiga,90050178
+35,Atletico de Madrid,Consuelo,Estadio de la Ceramica,1897,Ligue 1,89803928
+36,Villareal,Dipayal,Ciutat de Valencia,1979,Serie A,174059267
+37,Real Madrid,Batouri,Santiago Bernabeu,1966,Bundesliga,120682623
+38,Real Madrid,Nakhabino,Estadio de la Ceramica,2024,Premier League,204751673
+39,Valencia,Agpangi,Santiago Bernabeu,1976,Bundesliga,33109494
+40,Levante,Xindu,Ciutat de Valencia,1944,Bundesliga,302137095
+41,Villareal,Markivka,Benito Villamarin,1961,Bundesliga,389076896
+42,Betis,Pukou,Wanda Metropolitano,1908,Ligue 1,31965643
+43,Barcelona,Shuigou,Santiago Bernabeu,1977,Premier League,488215521
+44,Valencia,Cangshan,Wanda Metropolitano,1928,LaLiga,73311305
+45,Sevilla,Oliveira do Conde,Ciutat de Valencia,1912,Ligue 1,147540317
+46,Real Madrid,Coromandel,Camp Nou,1921,LaLiga,487574633
+47,Betis,Ban Phai,Ciutat de Valencia,2017,Premier League,171052448
+48,Betis,Jiujianfang,Santiago Bernabeu,1888,Premier League,227257115
+49,Granada,Fangbu,Camp Nou,1932,Ligue 1,470104664
+50,Sevilla,Los Angeles,Ciutat de Valencia,1926,Ligue 1,408429634
