@@ -35,6 +35,7 @@ include "cabecera.php";
                         <li class="list-group-item">Create/Delete Table</li>
                         <li class="list-group-item">Bulk CSV Upload</li>
                         <li class="list-group-item">List All Teams</li>
+                        <li class="list-group-item">Backup & Restore (SQL)</li>
                     </ul>
                 </div>
 

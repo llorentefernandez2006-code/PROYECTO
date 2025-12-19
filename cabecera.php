@@ -90,6 +90,7 @@ if (!isset($_SESSION["autenticado"]) || $_SESSION["autenticado"] !== true) {
                         <li><a class="dropdown-item" href="form_search_league.php">Search by League</a></li>
                         <li><a class="dropdown-item" href="stats_team_count.php">Teams per League</a></li>
                         <li><a class="dropdown-item" href="stats_league_budget.php">Budget per League</a></li>
+                        <li><a class="dropdown-item" href="backup_menu.php">Backup & Restore</a></li>
                     </ul>
                 </li>
 
